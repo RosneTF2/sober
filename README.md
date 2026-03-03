@@ -6,4 +6,5 @@ Not affiliated with Roblox.
 
 This GitHub repository serves as an issue tracker for bugs or feature suggestions.
 
-See [sober.vinegarhq.org](https://sober.vinegarhq.org) for more information.
+See [sober.vinegarhq.org](https://so
+ber.vinegarhq.org) for more information.
